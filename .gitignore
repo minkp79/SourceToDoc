@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 생성된 출력물 (소스 관리 불필요)
+output/
+output1/
+
+# 변환된 임시 docx (원본 .doc 에서 자동 생성)
+SourceToDoc_Plan/sdd_template.docx
+SourceToDoc_Plan/CTester.docx
+
+# OS
+Thumbs.db
+.DS_Store
